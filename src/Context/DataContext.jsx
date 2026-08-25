@@ -1,5 +1,6 @@
 import { createContext, useState } from "react";
 import axios from 'axios'
+import toast from 'react-hot-toast'
 
 export const DataContext = createContext(null);
 
@@ -26,8 +27,11 @@ export const DataProvider = ({ children }) => {
   const addToCart = (product) => {
     const existingProduct = cart.find(
       (item)=>item.id === product.id
+      
     );
+    
     if(existingProduct){
+      toast.Error('Product Already Add !')
     
       return;
 
@@ -36,6 +40,7 @@ export const DataProvider = ({ children }) => {
         ...cart,
         {...product, qty:1}
       ])
+      toast.success('Product Added Successfully !')
     }
 
   }

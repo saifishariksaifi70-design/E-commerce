@@ -58,18 +58,6 @@ const uniqueBrands = [...new Set(brandData)]
             }
 
       </div>
-      <h1 className='mt-5 font-semibold text-xl py-2'>Brand</h1>
-      <select name="" id="" 
-      value={brand}
-      onChange={(e)=>setBrand(e.target.value)}
-      className='bg-white w-full px-2 py-1 border-gray-200 border-2 rounded-2xl uppercase'>
-        <option value="All">All</option>
-        {
-          uniqueBrands?.map((item,index)=>(
-              <option key={index} value={item} className='uppercase'>{item}</option>
-          ))
-        }
-      </select>
       
       <h1 className='mt-5 font-semibold text-xl py-2'>Range</h1>
       <div className='mt-3'>
@@ -78,7 +66,7 @@ const uniqueBrands = [...new Set(brandData)]
     type="range"
     value={price}
     min="0"
-    max="5000"
+    max="200"
     className='w-full cursor-pointer'
     onChange={(e)=>setPrice(Number(e.target.value))}
 
@@ -86,9 +74,9 @@ const uniqueBrands = [...new Set(brandData)]
 
   <div className='flex justify-between text-sm'>
     <span>$0</span>
-    <span>$5000</span>
+    <span>$200</span>
   </div>
-        <p>₹ {price}</p>
+        <p>$ {price}</p>
   </div>
     </div>
   )

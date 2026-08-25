@@ -164,14 +164,6 @@ const Carts = () => {
         </div>
 
       )}
-      <div className="bg-gray-800 border-2 border-blue-950 w-full h-max rounded-md">
-        <p className="text-gray-100 text-center font-bold text-2xl">Order Summary</p>
-        <div>
-          <p>Original Price</p>
-          <p>${Math.round(total)}</p>
-        </div>
-
-      </div>
       </div>
 
     </div>

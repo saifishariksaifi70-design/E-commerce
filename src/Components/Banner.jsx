@@ -40,11 +40,7 @@ function Banner() {
 
             flex
             justify-center
-            items-center
-
-            px-4
-            sm:px-8
-          '
+            items-center px-4 sm:px-8'
         >
 
           <div
