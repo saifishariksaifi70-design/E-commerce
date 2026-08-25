@@ -1,7 +1,7 @@
 import React from 'react'
 import Banner1 from '../assets/Banner1.jpg'
 import Banner3 from '../assets/Banner3.jpg'
-import Banner4 from '../assets/banner4.jpg'
+import Banner4 from '../assets/Banner4.jpg'
 import 'swiper/css'
 import 'swiper/css/navigation'
 import 'swiper/css/pagination'
